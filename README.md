@@ -1,12 +1,5 @@
 # Perfis de Reclamações de Energia Elétrica
 
-- Componentes:
-  - Carlos Henrique Cortez Gomes
-  - Dieguito Maradona Silva de Oliveira
-  - Fabrício Oliveira de Souza
-  - João Carlos de Magalhães Rodrigues
-  - João Lucas Corcino Carvalho
-
 Quais reclamações de energia elétrica têm características em comum? Quais ficam distantes dos padrões observados e merecem revisão? Este projeto usa aprendizado não supervisionado para investigar essas perguntas com dados do Consumidor.gov.br de outubro de 2026.
 
 O DBSCAN identificou **65 perfis** no período de ajuste. Nos cinco últimos dias do mês, a regra de associação vinculou **2.230 das 2.719 reclamações (82,0%)** a esses perfis e separou **489** para revisão.
